@@ -1,0 +1,15 @@
+# Désinstallez Angular CLI (au cas ou une ancienne version d'Angular aurait été installée)
+npm uninstall -g @angular/cli
+
+# Installez Angular CLI version spécifique (la dernière si possible)
+npm install -g @angular/cli@21.0.6
+
+# Générez un projet appelé angular-starter avec choix manuel des options
+# Sélectionnez les options par défaut
+ng new angular-biblio
+
+# Positionnez vous dans le projet
+cd angular-biblio
+
+# Exécutez l'application
+npm run start
